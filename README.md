@@ -117,7 +117,7 @@ I build **modular backend architectures, REST APIs, and real-time data pipelines
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=AlejandroAlvarezLopez183&show_icons=true&theme=tokyonight&hide_border=true" width="49%" alt="GitHub Stats" />
+<img src="https://github-readme-stats-fast.vercel.app/api?username=AlejandroAlvarezLopez183&show_icons=true&theme=tokyonight&hide_border=true" width="49%" alt="GitHub Stats" />
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=AlejandroAlvarezLopez183&theme=tokyonight&hide_border=true" width="42%" alt="GitHub Streak" />
 
 </div>
